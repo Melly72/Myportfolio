@@ -2,6 +2,10 @@
 
 A responsive portfolio built with HTML, CSS, and JavaScript.
 
+## Tools and platforms
+
+Python, JavaScript, React Native, Node.js, Linux, Android Studio, Git, GitHub, relational databases, and WebShield.
+
 ## Run locally
 
 From the project directory, run:
