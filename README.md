@@ -1,4 +1,5 @@
-# Emmanuel Kipchumba — Portfolio
+# Emmanuel Kipchumba — Resume
+
 
 A responsive portfolio built with HTML, CSS, and JavaScript.
 
