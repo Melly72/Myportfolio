@@ -14,11 +14,9 @@ Then open <http://localhost:8000>.
 
 ## Publish with GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` deploys the site when changes are pushed to `main`.
-
 1. In the repository settings, open **Pages**.
-2. Set the build and deployment source to **GitHub Actions**.
-3. Push to `main` and wait for the Pages workflow to finish.
+2. Set the build and deployment source to **Deploy from a branch**.
+3. Select the `main` branch and the `/(root)` folder, then save.
 
 The published website is publicly accessible even when its source repository is private. Private-repository Pages availability depends on your GitHub plan. The portfolio includes contact information and a downloadable CV; review those details before publishing.
 
