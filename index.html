@@ -299,7 +299,10 @@
             <label>Email<input type="email" name="email" required></label>
             <label>Subject<input type="text" name="subject" required></label>
             <label>Your message<textarea name="message" rows="6" required></textarea></label>
-            <button class="btn btn-primary" type="submit" data-form-btn>Send message</button>
+            <div class="contact-actions">
+              <button class="btn btn-primary" type="submit" data-contact-method="email">Send by email</button>
+              <button class="btn btn-secondary" type="submit" data-contact-method="whatsapp">Send by WhatsApp</button>
+            </div>
             <p class="form-status" data-form-status aria-live="polite"></p>
           </form>
         </div>

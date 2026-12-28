@@ -52,8 +52,21 @@ form.addEventListener('submit',event=>{
   event.preventDefault();
   const fullname=form.elements.fullname.value.trim();
   const email=form.elements.email.value.trim();
+  const phone=form.elements.phone.value.trim();
   const subject=form.elements.subject.value.trim();
   const message=form.elements.message.value.trim();
-  document.querySelector('[data-form-status]').textContent='Opening your email application...';
-  window.location.href=`mailto:manumelly72@gmail.com?subject=${encodeURIComponent(subject||`Portfolio inquiry from ${fullname}`)}&body=${encodeURIComponent(`Name: ${fullname}\nEmail: ${email}\n\n${message}`)}`;
+  const body=`Name: ${fullname}\nEmail: ${email}${phone?`\nPhone: ${phone}`:''}\n\n${message}`;
+  const method=event.submitter?.dataset.contactMethod;
+  const status=document.querySelector('[data-form-status]');
+
+  if(method==='whatsapp'){
+    const whatsappUrl=`https://wa.me/254110298810?text=${encodeURIComponent(`${subject?`${subject}\n\n`:''}${body}`)}`;
+    window.open(whatsappUrl,'_blank','noopener,noreferrer');
+    status.textContent='WhatsApp opened with your message. Review it and tap Send to deliver.';
+    return;
+  }
+
+  const emailSubject=subject||`Portfolio inquiry from ${fullname}`;
+  window.location.href=`mailto:manumelly72@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(body)}`;
+  status.textContent='Your email application is opening with the message ready to send.';
 });
