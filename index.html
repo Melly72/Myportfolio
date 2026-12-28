@@ -1,1127 +1,277 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Emmanuel Kipchumba, Software Engineering graduate skilled in Python, JavaScript, React Native, databases, and cybersecurity.">
-  <meta name="theme-color" content="#1e1e1f">
-  <meta property="og:title" content="Emmanuel Kipchumba | Software Engineer">
-  <meta property="og:description" content="Software Engineering graduate and full-cycle application developer.">
-  <meta property="og:type" content="website">
-  <title>Emmanuel Kipchumba | Software Engineering Graduate</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css?v=3">
-
-  <!--
-    - google font link
-  -->
+  <meta name="description" content="Portfolio of Emmanuel Kipchumba, software engineering graduate and full-cycle application developer.">
+  <meta name="theme-color" content="#212428">
+  <link rel="icon" href="./assets/images/logo.ico">
+  <title>Emmanuel Kipchumba | Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="./assets/css/style.css?v=4">
 </head>
-
 <body>
-
-  <!--
-    - #MAIN
-  -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Emmanuel Kipchumba home">EK<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="active" href="#about">About</a>
+        <a href="#features">What I Do</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#resume">Resume</a>
+        <a href="#tools">Tools</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="assets/cv/Emmanuel_Kipchumba_CV.pdf" download>Download CV</a>
+    </div>
+  </header>
 
   <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <!-- Replace this placeholder with your own photo when you are ready. -->
-          <img src="./assets/images/profile-placeholder.svg" alt="Profile photo placeholder" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Emmanuel Kipchumba">Emmanuel Kipchumba</h1>
-
-          <p class="title">Software Engineering Graduate</p>
-          <a class="download-cv" href="./assets/documents/Emmanuel-Kipchumba-CV.pdf" download>
-            Download CV
-            <ion-icon name="download-outline"></ion-icon>
-          </a>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:manumelly72@gmail.com" class="contact-link">manumelly72@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+254110298810" class="contact-link">+254 110 298 810</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Languages</p>
-
-              <time>English, Swahili</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Moi's Bridge, Kenya</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://github.com/melly72" class="social-link" target="_blank" rel="noopener">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://linkedin.com/in/melly72" class="social-link" target="_blank" rel="noopener">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="mailto:manumelly72@gmail.com" class="social-link">
-              <ion-icon name="mail-outline"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Interests</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Achievements</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I am a detail-oriented Software Engineering graduate from Kisii University with hands-on experience
-            building full-cycle software applications, browser extensions, and mobile solutions.
-          </p>
-
-          <p>
-            I work across Python, JavaScript, React Native, relational databases, and Linux environments,
-            and I am eager to contribute to real-world engineering projects, learn industry best practices,
-            and collaborate with cross-functional teams to deliver scalable technical solutions.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What I do</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Application Development</h4>
-
-                <p class="service-item-text">
-                  Full-cycle application development with practical, scalable system design.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web Development</h4>
-
-                <p class="service-item-text">
-                  Responsive web solutions using JavaScript, HTML/CSS, Node.js, and relational databases.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile Apps</h4>
-
-                <p class="service-item-text">
-                  Cross-platform mobile application development with React Native and Android Studio.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Security Engineering</h4>
-
-                <p class="service-item-text">
-                  Browser security concepts, cybersecurity fundamentals, and AI-powered security workflows.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Core Competencies</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/icon-dev.svg" alt="Full-cycle development" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Full-Cycle Development</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Experience across problem identification, system design, implementation, testing, deployment,
-                    documentation, Git/GitHub version control, and iterative improvement.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/icon-app.svg" alt="Cross-platform development" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Cross-Platform Development</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Skilled in React Native, Android Studio, Node.js, JavaScript, responsive components,
-                    environment configuration, dependency management, and mobile testing.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/icon-design.svg" alt="System design" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>System Design</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Strong analytical problem-solving, software architecture, database design, and the ability to
-                    translate technical and security requirements into practical workflows.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/icon-photo.svg" alt="Agile collaboration" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Agile Collaboration</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Comfortable collaborating across teams, communicating technical progress, and supporting
-                    dependable delivery in fast-moving, real-world project environments.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/icon-dev.svg" alt="Full-cycle development" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Full-Cycle Development</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Experience across problem identification, system design, implementation, testing, deployment,
-                  documentation, Git/GitHub version control, and iterative improvement.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-        <!-- Tools and platforms -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Tools & Platforms</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-python.svg" alt="Python logo" loading="lazy">
-                <figcaption class="tool-name">Python</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-javascript.svg" alt="JavaScript logo" loading="lazy">
-                <figcaption class="tool-name">JavaScript</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-react-native.svg" alt="React logo" loading="lazy">
-                <figcaption class="tool-name">React Native</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-nodejs.svg" alt="Node.js logo" loading="lazy">
-                <figcaption class="tool-name">Node.js</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-linux.svg" alt="Linux logo" loading="lazy">
-                <figcaption class="tool-name">Linux</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-android-studio.svg" alt="Android Studio logo" loading="lazy">
-                <figcaption class="tool-name">Android Studio</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-git.svg" alt="Git logo" loading="lazy">
-                <figcaption class="tool-name">Git</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-github.svg" alt="GitHub logo" loading="lazy">
-                <figcaption class="tool-name">GitHub</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/tool-database.svg" alt="Relational database icon" loading="lazy">
-                <figcaption class="tool-name">Relational Databases</figcaption>
-              </figure>
-            </li>
-
-            <li class="clients-item">
-              <figure class="tool-item">
-                <img src="./assets/images/webshield-logo.jpg" alt="WebShield logo" loading="lazy">
-                <figcaption class="tool-name">WebShield</figcaption>
-              </figure>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Welcome to my world</p>
+          <h1>Hi, I'm <strong>Emmanuel</strong><br>a <span id="typed-role">Software Engineer</span><span class="cursor">|</span></h1>
+          <p class="hero-description">I’m Emmanuel Kipchumba, a Software Engineering graduate from Kisii University in Kenya. I build reliable full-stack applications, cross-platform mobile solutions, and AI-driven cybersecurity tools.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/cv/Emmanuel_Kipchumba_CV.pdf" download>Download CV</a>
+            <a class="btn btn-secondary" href="#portfolio">View My Work</a>
           </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Bachelor of Science in Software Engineering</h4>
-
-              <span>Kisii University | Kisii, Kenya | Graduated 2026</span>
-
-              <p class="timeline-text">
-                Relevant coursework: Database Management Systems, Software Engineering Principles,
-                Data Structures & Algorithms, Object-Oriented Programming, Network & Information Security.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">K.C.S.E Certificate</h4>
-
-              <span>ORTUM HIGH SCHOOL | Kapenguria, Kenya | Completed 2021</span>
-
-              <p class="timeline-text">
-                Kenya Certificate of Secondary Education.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+          <div class="hero-social">
+            <span>Find with me</span>
+            <div class="social-row">
+              <a href="https://github.com/melly72" target="_blank" rel="noopener" aria-label="GitHub"><i class="devicon-github-original" aria-hidden="true"></i></a>
+              <a href="https://linkedin.com/in/melly72" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="devicon-linkedin-plain colored" aria-hidden="true"></i></a>
+              <a href="mailto:manumelly72@gmail.com" aria-label="Email">@</a>
             </div>
-
-            <h3 class="h3">Experience</h3>
           </div>
+        </div>
+        <div class="hero-visual" aria-label="Emmanuel Kipchumba profile">
+          <!-- TODO: Replace with assets/images/profile.jpg -->
+          <img src="https://placehold.co/400x400/1e1e24/ffffff?text=Emmanuel+K." alt="Emmanuel Kipchumba">
+        </div>
+      </div>
+    </section>
 
-          <ol class="timeline-list">
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-heading"><p>Features</p><h2>What I Do</h2></div>
+        <div class="feature-grid">
+          <article class="inbio-card feature-card">
+            <div class="feature-icon">&lt;/&gt;</div>
+            <h3>Web Development</h3>
+            <p>Responsive, accessible applications using JavaScript, HTML/CSS, Node.js, and relational databases.</p>
+          </article>
+          <article class="inbio-card feature-card">
+            <div class="feature-icon">◆</div>
+            <h3>Application Development</h3>
+            <p>Full-cycle application development with practical, scalable system design, testing, deployment, and documentation.</p>
+          </article>
+          <article class="inbio-card feature-card">
+            <div class="feature-icon">▣</div>
+            <h3>Mobile Applications</h3>
+            <p>Cross-platform mobile experiences with React Native and Android Studio.</p>
+          </article>
+          <article class="inbio-card feature-card">
+            <div class="feature-icon">◇</div>
+            <h3>Security Engineering</h3>
+            <p>Practical browser security, anti-phishing workflows, and AI-powered protection concepts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            <li class="timeline-item">
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-heading"><p>Technical toolkit</p><h2>Tools & Technologies I Use</h2></div>
+        <div class="tools-grid">
+          <article class="tool-card"><i class="devicon-python-plain colored"></i><span>Python</span></article>
+          <article class="tool-card"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></article>
+          <article class="tool-card"><i class="devicon-mysql-plain colored"></i><span>SQL</span></article>
+          <article class="tool-card"><i class="devicon-html5-plain colored"></i><span>HTML5</span></article>
+          <article class="tool-card"><i class="devicon-css3-plain colored"></i><span>CSS3</span></article>
+          <article class="tool-card"><i class="devicon-react-original colored"></i><span>React Native</span></article>
+          <article class="tool-card"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></article>
+          <article class="tool-card"><i class="devicon-androidstudio-plain colored"></i><span>Android Studio</span></article>
+          <article class="tool-card"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></article>
+          <article class="tool-card"><i class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></article>
+          <article class="tool-card"><i class="devicon-linux-plain colored"></i><span>Linux</span></article>
+          <article class="tool-card"><i class="devicon-kali-linux-plain colored"></i><span>Kali Linux</span></article>
+          <article class="tool-card"><i class="devicon-git-plain colored"></i><span>Git</span></article>
+          <article class="tool-card"><i class="devicon-github-original"></i><span>GitHub</span></article>
+          <article class="tool-card"><i class="devicon-docker-plain colored"></i><span>Docker</span></article>
+        </div>
+      </div>
+    </section>
 
-              <h4 class="h4 timeline-item-title">Team Lead - Web-Shield</h4>
-
-              <span>Shield-Group | Kisii University</span>
-
-              <p class="timeline-text">
-                Led the end-to-end architecture and development of an AI-powered browser extension
-                that enhances web security. Designed workflows translating security requirements into user-facing features.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Mobile Application Developer</h4>
-
-              <span>Cross-Platform Prototype</span>
-
-              <p class="timeline-text">
-                Configured Android Studio, React Native, and Node.js; built and tested responsive components;
-                managed dependencies and version control with Git/GitHub.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Python & JavaScript</h5>
-                <data value="85">85%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">React Native & Node.js</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">SQL & Databases</h5>
-                <data value="85">85%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Git, Docker & Linux</h5>
-                <data value="75">75%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 75%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Cybersecurity</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-                <li class="select-item">
-                <button data-select-item>Cybersecurity</button>
-                </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading"><p>About me</p><h2>Engineer, Builder, Collaborator</h2></div>
+        <div class="about-grid">
+          <div class="inbio-card about-card">
+            <p>I’m Emmanuel Kipchumba, a Software Engineering graduate from Kisii University, based in Kenya. I’m passionate about building reliable full-stack applications and cross-platform mobile solutions that solve practical problems with clean, maintainable code.</p>
+            <p>I also work at the intersection of software development and cybersecurity, creating AI-driven tools that help organizations and everyday users recognize threats before they become breaches. I enjoy collaboration, continuous learning, and delivering complete solutions from architecture through deployment.</p>
+          </div>
+          <div class="inbio-card competency-card">
+            <h3>Core Competencies</h3>
+            <ul>
+              <li><strong>Full-Cycle Development</strong><span>Problem identification, design, implementation, testing, deployment, Git/GitHub, and iterative improvement.</span></li>
+              <li><strong>Cross-Platform Development</strong><span>React Native, Android Studio, Node.js, responsive components, and mobile testing.</span></li>
+              <li><strong>System Design</strong><span>Architecture, database design, analytics, and translating requirements into practical workflows.</span></li>
+              <li><strong>Agile Collaboration</strong><span>Cross-team communication and dependable delivery in real-world environments.</span></li>
             </ul>
-
           </div>
-
-          <ul class="project-list">
-
-            <li class="project-item active" data-filter-item data-category="cybersecurity">
-              <article>
-
-                <figure class="project-img">
-                  <img src="./assets/images/interest-cybersecurity.jpg" alt="Cybersecurity circuit board representing WebShield" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">WebShield: AI-Powered Anti-Phishing Protection</h3>
-
-                <p class="project-category">Cybersecurity | Artificial Intelligence</p>
-                <p class="project-description">
-                  A platform that detects and helps prevent phishing in real time. It combines a browser extension,
-                  URL checks, download risk alerts, machine learning threat scoring, and central policy control for
-                  organizations.
-                </p>
-                <a class="project-demo-link" href="https://web-shield.netlify.app" target="_blank" rel="noopener noreferrer">
-                  Live demo
-                  <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
-                </a>
-
-              </article>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="applications">
-              <article>
-
-                <figure class="project-img">
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Cross-Platform Mobile Prototype</h3>
-
-                <p class="project-category">React Native | Android Studio | Node.js</p>
-
-              </article>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="interests">
-
-        <header>
-          <h2 class="h2 article-title">Interests</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/interest-architecture.jpg" alt="Laptop and tools used for software development" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Architecture</p>
-
-                    <span class="dot"></span>
-
-                    <time>Personal interest</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Software Architecture</h3>
-
-                  <p class="blog-text">
-                    Designing maintainable systems, clear workflows, and dependable application structures.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/interest-cybersecurity.jpg" alt="Digital circuit board representing cybersecurity" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Security</p>
-
-                    <span class="dot"></span>
-
-                    <time>Career focus</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Cybersecurity</h3>
-
-                  <p class="blog-text">
-                    Exploring practical browser security, network defense, and vulnerability awareness.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/interest-cloud.jpg" alt="Earth at night showing connected cities" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Infrastructure</p>
-
-                    <span class="dot"></span>
-
-                    <time>Career focus</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Cloud Infrastructure</h3>
-
-                  <p class="blog-text">
-                    Learning scalable deployment patterns and reliable Linux-based infrastructure.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/interest-collaboration.jpg" alt="Software team working together around laptops" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Teamwork</p>
-
-                    <span class="dot"></span>
-
-                    <time>Professional value</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Agile Collaboration</h3>
-
-                  <p class="blog-text">
-                    Working across disciplines to plan, build, test, and deliver useful software.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/interest-football.jpg" alt="Football boot resting on a soccer ball" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Sport</p>
-
-                    <span class="dot"></span>
-
-                    <time>Personal interest</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Football</h3>
-
-                  <p class="blog-text">
-                    Staying active and appreciating team strategy, discipline, and competitive spirit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/interest-languages.jpg" alt="Writing notes with a pen" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Languages</p>
-
-                    <span class="dot"></span>
-
-                    <time>Communication</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">English & Swahili</h3>
-
-                  <p class="blog-text">
-                    Professional working proficiency in English and native fluency in Swahili.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-      <!--
-        - #ACHIEVEMENTS
-      -->
-
-      <article class="achievements" data-page="achievements">
-
-        <header>
-          <h2 class="h2 article-title">Achievements</h2>
-        </header>
-
-        <section>
-          <ul class="achievement-list">
-
-            <li class="achievement-item">
-              <figure class="achievement-image">
-                <!-- Replace this placeholder with: <img src="./assets/images/graduation.jpg" alt="Emmanuel at graduation" loading="lazy"> -->
-                <div class="achievement-placeholder">
-                  <ion-icon name="school-outline" aria-hidden="true"></ion-icon>
-                  <span>Add your graduation photo here</span>
-                </div>
-              </figure>
-
-              <div class="achievement-content">
-                <p class="achievement-category">Education</p>
-                <h3 class="h3">BSc Software Engineering, Kisii University</h3>
-                <p class="achievement-description">
-                  Graduated in December 2026 with a Bachelor's Degree, Second Class Honours (Lower Division), with
-                  practical skills in software development and cybersecurity.
-                </p>
-              </div>
-            </li>
-
-            <li class="achievement-item">
-              <figure class="achievement-image">
-                <!-- Replace this placeholder with: <img src="./assets/images/award.jpg" alt="Emmanuel receiving an award" loading="lazy"> -->
-                <div class="achievement-placeholder">
-                  <ion-icon name="trophy-outline" aria-hidden="true"></ion-icon>
-                  <span>Add your award photo here</span>
-                </div>
-              </figure>
-
-              <div class="achievement-content">
-                <p class="achievement-category">Recognition</p>
-                <h3 class="h3">Cybersecurity &amp; AI Track Winner, 4th at Nationals</h3>
-                <p class="achievement-description">
-                  WebShield took the top position in the Cybersecurity &amp; AI track at the Western Regional
-                  Competition (WRRIC), then placed 4th nationally at the NEIL Campus Spark under the Digital
-                  Transformation AI track competition.
-                </p>
-              </div>
-            </li>
-
-          </ul>
-        </section>
-
-      </article>
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              title="Map showing Moi's Bridge, Kenya"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=35.0700%2C0.8200%2C35.1700%2C0.9200&amp;layer=mapnik&amp;marker=0.8700%2C35.1200"
-              width="400" height="300" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="mailto:manumelly72@gmail.com" method="post" enctype="text/plain" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-heading"><p>Visit my portfolio and keep your feedback</p><h2>My Portfolio</h2></div>
+        <div class="portfolio-grid">
+          <article class="inbio-card project-card">
+            <a class="project-image" href="https://web-shield.netlify.app" target="_blank" rel="noopener">
+              <img src="./assets/images/webshield-logo.jpg" alt="WebShield AI anti-phishing platform" loading="lazy">
+              <span>Visit project ↗</span>
+            </a>
+            <h3><a href="https://web-shield.netlify.app" target="_blank" rel="noopener">WebShield — AI-Powered Web Security Browser Extension</a></h3>
+            <p class="project-description">An intelligent browser extension engineered to protect users from phishing attacks, malicious scripts, and unsafe links in real time. Built as Team Lead at Kisii University (ShieldGroup), WebShield analyzes webpage behavior and URLs using AI-driven threat detection to alert users before security breaches occur.</p>
+            <ul class="project-highlights">
+              <li>Real-time phishing and malicious URL detection</li>
+              <li>Lightweight browser integration with instant user security alerts</li>
+              <li>Full-cycle architecture, threat modeling, and team leadership</li>
+            </ul>
+            <div class="tech-tags"><span>JavaScript</span><span>Python</span><span>AI / Machine Learning</span><span>Browser Extension API</span><span>Cybersecurity</span></div>
+            <div class="project-actions">
+              <a class="project-button" href="https://github.com/melly72" target="_blank" rel="noopener">GitHub Repo</a>
+              <a class="project-button" href="https://web-shield.netlify.app" target="_blank" rel="noopener">Case Study / Demo</a>
             </div>
+          </article>
+          <article class="inbio-card project-card">
+            <div class="project-image"><img src="./assets/images/project-2.png" alt="Cross-platform mobile prototype" loading="lazy"></div>
+            <h3>Cross-Platform Mobile &amp; Web Solution</h3>
+            <p class="project-description">A responsive cross-platform application built with React Native and Node.js for a consistent experience across mobile and web platforms. The solution includes reusable UI components, API-driven data flows, and practical device integration.</p>
+            <ul class="project-highlights">
+              <li>Reusable cross-platform interface components</li>
+              <li>REST API integration and responsive data workflows</li>
+              <li>Git-based collaboration and Android testing</li>
+            </ul>
+            <div class="tech-tags"><span>React Native</span><span>JavaScript</span><span>Node.js</span><span>Android Studio</span><span>REST APIs</span></div>
+            <div class="project-actions">
+              <a class="project-button" href="https://github.com/melly72" target="_blank" rel="noopener">GitHub Repo</a>
+              <a class="project-button" href="#" aria-label="Live demo placeholder">Live Demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="section-heading"><p>7+ project areas and growing</p><h2>My Resume</h2></div>
+        <div class="resume-tabs" role="tablist" aria-label="Resume sections">
+          <button class="active" type="button" role="tab" aria-selected="true" data-tab="education">Education</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="skills">Professional Skills</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="experience">Experience</button>
+        </div>
+        <div class="resume-panel active" data-panel="education">
+          <div class="resume-column"><p class="resume-kicker">Graduated 2026</p><h3>Education Quality</h3><article class="timeline-card"><span class="timeline-date">Kisii University | Kisii, Kenya</span><h4>Bachelor of Science in Software Engineering</h4><p>Relevant coursework: Database Management Systems, Software Engineering Principles, Data Structures & Algorithms, Object-Oriented Programming, and Network & Information Security.</p></article></div>
+          <div class="resume-column"><p class="resume-kicker">Completed 2021</p><h3>Additional Learning</h3><article class="timeline-card"><span class="timeline-date">ORTUM HIGH SCHOOL | Kapenguria, Kenya</span><h4>K.C.S.E Certificate</h4><p>Kenya Certificate of Secondary Education.</p></article></div>
+        </div>
+        <div class="resume-panel" data-panel="skills">
+          <div class="resume-column"><p class="resume-kicker">Tools & Platforms</p><h3>Development Skills</h3><div class="skill-list">
+            <div class="skill"><div><span>Python & JavaScript</span><span>85%</span></div><i><b style="--value:85%"></b></i></div>
+            <div class="skill"><div><span>React Native & Node.js</span><span>80%</span></div><i><b style="--value:80%"></b></i></div>
+            <div class="skill"><div><span>SQL & Databases</span><span>85%</span></div><i><b style="--value:85%"></b></i></div>
+            <div class="skill"><div><span>Git, Docker & Linux</span><span>75%</span></div><i><b style="--value:75%"></b></i></div>
+          </div></div>
+          <div class="resume-column"><p class="resume-kicker">Workflow</p><h3>Engineering Skills</h3><div class="skill-list">
+            <div class="skill"><div><span>Git & GitHub</span><span>90%</span></div><i><b style="--value:90%"></b></i></div>
+            <div class="skill"><div><span>Databases</span><span>80%</span></div><i><b style="--value:80%"></b></i></div>
+            <div class="skill"><div><span>Linux</span><span>76%</span></div><i><b style="--value:76%"></b></i></div>
+            <div class="skill"><div><span>Android Studio</span><span>72%</span></div><i><b style="--value:72%"></b></i></div>
+          </div></div>
+        </div>
+        <div class="resume-panel" data-panel="experience">
+          <div class="resume-column"><p class="resume-kicker">Shield-Group | Kisii University</p><h3>Job Experience</h3><article class="timeline-card"><span class="timeline-date">Team Lead</span><h4>Team Lead - Web-Shield</h4><p>Led end-to-end architecture and development of an AI-powered browser extension. Designed workflows translating security requirements into user-facing features.</p></article></div>
+          <div class="resume-column"><p class="resume-kicker">Cross-Platform Prototype</p><h3>Development Experience</h3><article class="timeline-card"><span class="timeline-date">Mobile Developer</span><h4>Mobile Application Developer</h4><p>Configured Android Studio, React Native, and Node.js; built and tested responsive components; managed dependencies and version control with Git/GitHub.</p></article></div>
+        </div>
+      </div>
+    </section>
 
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    <section class="section" id="interests">
+      <div class="container">
+        <div class="section-heading"><p>Personal interests</p><h2>What Inspires Me</h2></div>
+        <div class="interest-grid">
+          <article class="inbio-card interest-card"><img src="./assets/images/interest-architecture.jpg" alt="Software development tools" loading="lazy"><div><span>Architecture · Personal interest</span><h3>Software Architecture</h3><p>Designing maintainable systems, clear workflows, and dependable application structures.</p></div></article>
+          <article class="inbio-card interest-card"><img src="./assets/images/interest-cybersecurity.jpg" alt="Cybersecurity circuit board" loading="lazy"><div><span>Security · Career focus</span><h3>Cybersecurity</h3><p>Practical browser security, network defense, and vulnerability awareness.</p></div></article>
+          <article class="inbio-card interest-card"><img src="./assets/images/interest-cloud.jpg" alt="Connected cities at night" loading="lazy"><div><span>Infrastructure · Career focus</span><h3>Cloud Infrastructure</h3><p>Scalable deployment patterns and reliable Linux-based infrastructure.</p></div></article>
+          <article class="inbio-card interest-card"><img src="./assets/images/interest-collaboration.jpg" alt="Software team collaborating" loading="lazy"><div><span>Teamwork · Professional value</span><h3>Agile Collaboration</h3><p>Working across disciplines to plan, build, test, and deliver useful software.</p></div></article>
+          <article class="inbio-card interest-card"><img src="./assets/images/interest-football.jpg" alt="Football boot and ball" loading="lazy"><div><span>Sport · Personal interest</span><h3>Football</h3><p>Team strategy, discipline, and competitive spirit.</p></div></article>
+          <article class="inbio-card interest-card"><img src="./assets/images/interest-languages.jpg" alt="Writing notes" loading="lazy"><div><span>Communication</span><h3>English & Swahili</h3><p>Professional working proficiency in English and native fluency in Swahili.</p></div></article>
+        </div>
+      </div>
+    </section>
 
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-heading"><p>Recognition & milestones</p><h2>Achievements</h2></div>
+        <div class="achievement-grid">
+          <article class="inbio-card achievement-card">
+            <!-- TODO: Replace with assets/images/graduation.jpg -->
+            <img class="achievement-photo" src="https://placehold.co/800x450/1e1e24/00d285?text=Graduation+Photo+Coming+Soon" alt="Graduation photo coming soon" loading="lazy">
+            <p>Education</p>
+            <h3>Bachelor of Science in Software Engineering</h3>
+            <span>Kisii University | Graduated 2026</span>
+            <div>Completed comprehensive training in software architecture, database management systems, algorithms, and network security, culminating in full-cycle capstone software development.</div>
+          </article>
+          <article class="inbio-card achievement-card">
+            <!-- TODO: Replace with assets/images/webshield-award.jpg -->
+            <img class="achievement-photo" src="https://placehold.co/800x450/1e1e24/00d285?text=WebShield+Award+Photo+Coming+Soon" alt="WebShield award photo coming soon" loading="lazy">
+            <p>Recognition</p>
+            <h3>WebShield — Campus Spark &amp; Security Innovation Recognition</h3>
+            <span>Team Lead, ShieldGroup | Kisii University</span>
+            <div>Recognized for designing and pitching WebShield, an AI-powered browser security extension aimed at protecting everyday users and organizations against web-based cyber threats.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading"><p>Contact</p><h2>Contact With Me</h2></div>
+        <div class="contact-grid">
+          <aside class="inbio-card contact-card">
+            <!-- TODO: Replace with assets/images/profile.jpg -->
+            <div class="contact-avatar"><img src="https://placehold.co/400x400/1e1e24/ffffff?text=Emmanuel+K." alt="Emmanuel Kipchumba"></div>
+            <h3>Emmanuel Kipchumba</h3>
+            <p class="contact-role">Software Engineering Graduate</p>
+            <p>Moi’s Bridge, Kenya | Available for On-Site, Hybrid &amp; Remote Roles</p>
+            <div class="contact-lines">
+              <a href="tel:+254110298810">+254110298810</a>
+              <a href="mailto:manumelly72@gmail.com">manumelly72@gmail.com</a>
+              <a href="https://github.com/melly72" target="_blank" rel="noopener">github.com/melly72</a>
+              <a href="https://linkedin.com/in/melly72" target="_blank" rel="noopener">linkedin.com/in/melly72</a>
+            </div>
+          </aside>
+          <form class="inbio-card contact-form" data-form>
+            <div class="form-row"><label>Your name<input type="text" name="fullname" required></label><label>Phone number<input type="tel" name="phone"></label></div>
+            <label>Email<input type="email" name="email" required></label>
+            <label>Subject<input type="text" name="subject" required></label>
+            <label>Your message<textarea name="message" rows="6" required></textarea></label>
+            <button class="btn btn-primary" type="submit" data-form-btn>Send message</button>
+            <p class="form-status" data-form-status aria-live="polite"></p>
           </form>
-
-        </section>
-
-      </article>
-
-    </div>
-
+        </div>
+      </div>
+    </section>
   </main>
-
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
+  <footer><div class="container"><p>© 2026 Emmanuel Kipchumba. All rights reserved.</p></div></footer>
   <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
 </body>
-
 </html>
