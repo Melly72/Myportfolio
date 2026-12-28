@@ -23,7 +23,7 @@ Then open <http://localhost:8000>.
 
 1. In the repository settings, open **Pages**.
 2. Set the build and deployment source to **Deploy from a branch**.
-3. Select the `inbio-web-developer-theme` branch and the `/(root)` folder, then save.
+3. Select the `main` branch and the `/(root)` folder, then save.
 
 The published website is publicly accessible even when its source repository is private. Private-repository Pages availability depends on your GitHub plan. The portfolio includes contact information and a downloadable CV; review those details before publishing.
 
