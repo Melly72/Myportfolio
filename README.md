@@ -3,6 +3,8 @@
 
 A responsive portfolio built with HTML, CSS, and JavaScript.
 
+The `inbio-web-developer-theme` branch contains the dark Inbio-inspired redesign.
+
 ## Tools and platforms
 
 Python, JavaScript, React Native, Node.js, Linux, Android Studio, Git, GitHub, relational databases, and WebShield.
