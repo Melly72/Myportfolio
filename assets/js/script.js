@@ -24,38 +24,42 @@ const observer=new IntersectionObserver(entries=>{
 },{rootMargin:'-40% 0px -55%',threshold:0});
 sections.forEach(section=>observer.observe(section));
 
-const tabButtons=document.querySelectorAll('[data-tab]');
-const panels=document.querySelectorAll('[data-panel]');
-tabButtons.forEach(button=>button.addEventListener('click',()=>{
-  tabButtons.forEach(item=>{item.classList.remove('active');item.setAttribute('aria-selected','false')});
-  panels.forEach(panel=>panel.classList.remove('active'));
-  button.classList.add('active');button.setAttribute('aria-selected','true');
-  document.querySelector(`[data-panel="${button.dataset.tab}"]`).classList.add('active');
-}));
-
-const roles=['Software Engineer','Mobile Developer','Security Builder'];
 const roleElement=document.querySelector('#typed-role');
-let roleIndex=0,characterIndex=roles[0].length,deleting=true;
-setInterval(()=>{
-  if(deleting){
-    characterIndex--;
-    if(characterIndex<=0){deleting=false;roleIndex=(roleIndex+1)%roles.length}
-  }else{
-    characterIndex++;
-    if(characterIndex>=roles[roleIndex].length)deleting=true;
-  }
-  roleElement.textContent=roles[roleIndex].slice(0,Math.max(characterIndex,1));
-},deleting?90:120);
+if(roleElement&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const roles=['Software Engineer','Full-Stack Developer','Cybersecurity Enthusiast'];
+  let roleIndex=0;
+  let characterIndex=roles[0].length;
+  let deleting=true;
+
+  const animateRole=()=>{
+    const role=roles[roleIndex];
+    characterIndex+=deleting?-1:1;
+    roleElement.textContent=role.slice(0,characterIndex);
+
+    let delay=deleting?45:85;
+    if(deleting&&characterIndex===0){
+      deleting=false;
+      roleIndex=(roleIndex+1)%roles.length;
+      delay=250;
+    }else if(!deleting&&characterIndex===role.length){
+      deleting=true;
+      delay=1400;
+    }
+
+    window.setTimeout(animateRole,delay);
+  };
+
+  window.setTimeout(animateRole,1400);
+}
 
 const form=document.querySelector('[data-form]');
 form.addEventListener('submit',event=>{
   event.preventDefault();
   const fullname=form.elements.fullname.value.trim();
   const email=form.elements.email.value.trim();
-  const phone=form.elements.phone.value.trim();
   const subject=form.elements.subject.value.trim();
   const message=form.elements.message.value.trim();
-  const body=`Name: ${fullname}\nEmail: ${email}${phone?`\nPhone: ${phone}`:''}\n\n${message}`;
+  const body=`Name: ${fullname}\nEmail: ${email}\n\n${message}`;
   const method=event.submitter?.dataset.contactMethod;
   const status=document.querySelector('[data-form-status]');
 
