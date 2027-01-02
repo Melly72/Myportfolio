@@ -24,6 +24,25 @@ const observer=new IntersectionObserver(entries=>{
 },{rootMargin:'-40% 0px -55%',threshold:0});
 sections.forEach(section=>observer.observe(section));
 
+const revealItems=document.querySelectorAll('.section-heading,.expertise-card,.principle-card,.feature-card,.project-card,.journey-column,.interest-card,.achievement-card,.contact-card,.contact-form');
+if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.documentElement.classList.add('has-scroll-reveal');
+  const revealObserver=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },{threshold:.12,rootMargin:'0px 0px -32px 0px'});
+
+  revealItems.forEach((item,index)=>{
+    item.classList.add('scroll-reveal');
+    item.style.setProperty('--reveal-delay',`${(index%4)*65}ms`);
+    revealObserver.observe(item);
+  });
+}
+
 const roleElement=document.querySelector('#typed-role');
 if(roleElement&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
   const roles=['Software Engineer','Full-Stack Developer','Cybersecurity Enthusiast'];
