@@ -27,7 +27,7 @@ footer{border-top:1px solid rgba(255,255,255,.035);padding:28px 0;text-align:cen
 .competency-card strong{color:var(--accent);font:600 14px "Montserrat",sans-serif}
 .competency-card span{color:#adb7c4;font-size:13px}
 .project-description{margin:14px 0 0;color:#adb7c4;font-size:14px}
-.interest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.interest-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .interest-card{overflow:hidden}
 .interest-card img{width:100%;height:190px;object-fit:cover;filter:saturate(.75)}
 .interest-card div{padding:24px}
